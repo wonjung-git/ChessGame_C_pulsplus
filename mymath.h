@@ -1,8 +1,6 @@
 #ifndef MYMATH_H
 #define MYMATH_H
 
-int MyAbs(int a){
-    return a<0 ? -1*a : a;
-}
+int MyAbs(int a);
 
 #endif // MYMATH_H

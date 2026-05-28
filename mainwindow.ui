@@ -91,7 +91,7 @@ padding: 0px;</string>
        <rect>
         <x>30</x>
         <y>10</y>
-        <width>481</width>
+        <width>482</width>
         <height>431</height>
        </rect>
       </property>
@@ -111,10 +111,16 @@ padding: 0px;</string>
        <item row="2" column="1">
         <widget class="QPushButton" name="board_b6">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -149,10 +155,16 @@ border: 2px solid #000000;
        <item row="6" column="6">
         <widget class="QPushButton" name="board_g2">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -187,10 +199,16 @@ border: 2px solid #000000;
        <item row="7" column="7">
         <widget class="QPushButton" name="board_h1">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -225,10 +243,16 @@ border: 2px solid #000000;
        <item row="4" column="7">
         <widget class="QPushButton" name="board_h4">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -263,10 +287,16 @@ border: 2px solid #000000;
        <item row="4" column="1">
         <widget class="QPushButton" name="board_b4">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -301,10 +331,16 @@ border: 2px solid #000000;
        <item row="2" column="3">
         <widget class="QPushButton" name="board_d6">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -339,10 +375,16 @@ border: 2px solid #000000;
        <item row="6" column="2">
         <widget class="QPushButton" name="board_c2">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -377,10 +419,16 @@ border: 2px solid #000000;
        <item row="6" column="7">
         <widget class="QPushButton" name="board_h2">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -415,10 +463,16 @@ border: 2px solid #000000;
        <item row="6" column="0">
         <widget class="QPushButton" name="board_a2">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -453,10 +507,16 @@ border: 2px solid #000000;
        <item row="5" column="4">
         <widget class="QPushButton" name="board_e3">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -491,10 +551,16 @@ border: 2px solid #000000;
        <item row="0" column="6">
         <widget class="QPushButton" name="board_g8">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -529,10 +595,16 @@ border: 2px solid #000000;
        <item row="4" column="5">
         <widget class="QPushButton" name="board_f4">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -567,10 +639,16 @@ border: 2px solid #000000;
        <item row="6" column="5">
         <widget class="QPushButton" name="board_f2">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -605,10 +683,16 @@ border: 2px solid #000000;
        <item row="2" column="4">
         <widget class="QPushButton" name="board_e6">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -643,10 +727,16 @@ border: 2px solid #000000;
        <item row="3" column="2">
         <widget class="QPushButton" name="board_c5">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -681,10 +771,16 @@ border: 2px solid #000000;
        <item row="0" column="5">
         <widget class="QPushButton" name="board_f8">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -719,10 +815,16 @@ border: 2px solid #000000;
        <item row="2" column="5">
         <widget class="QPushButton" name="board_f6">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -757,10 +859,16 @@ border: 2px solid #000000;
        <item row="5" column="3">
         <widget class="QPushButton" name="board_d3">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -795,10 +903,16 @@ border: 2px solid #000000;
        <item row="1" column="2">
         <widget class="QPushButton" name="board_c7">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -833,10 +947,16 @@ border: 2px solid #000000;
        <item row="1" column="7">
         <widget class="QPushButton" name="board_h7">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -871,10 +991,16 @@ border: 2px solid #000000;
        <item row="0" column="4">
         <widget class="QPushButton" name="board_e8">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -909,10 +1035,16 @@ border: 2px solid #000000;
        <item row="5" column="5">
         <widget class="QPushButton" name="board_f3">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -947,10 +1079,16 @@ border: 2px solid #000000;
        <item row="2" column="2">
         <widget class="QPushButton" name="board_c6">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -985,10 +1123,16 @@ border: 2px solid #000000;
        <item row="3" column="1">
         <widget class="QPushButton" name="board_b5">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -1023,10 +1167,16 @@ border: 2px solid #000000;
        <item row="3" column="6">
         <widget class="QPushButton" name="board_g5">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -1061,10 +1211,16 @@ border: 2px solid #000000;
        <item row="6" column="3">
         <widget class="QPushButton" name="board_d2">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -1099,10 +1255,16 @@ border: 2px solid #000000;
        <item row="1" column="1">
         <widget class="QPushButton" name="board_b7">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -1137,10 +1299,16 @@ border: 2px solid #000000;
        <item row="7" column="2">
         <widget class="QPushButton" name="board_c1">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -1175,10 +1343,16 @@ border: 2px solid #000000;
        <item row="7" column="0">
         <widget class="QPushButton" name="board_a1">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -1213,10 +1387,16 @@ border: 2px solid #000000;
        <item row="5" column="2">
         <widget class="QPushButton" name="board_c3">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -1251,10 +1431,16 @@ border: 2px solid #000000;
        <item row="0" column="7">
         <widget class="QPushButton" name="board_h8">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -1289,10 +1475,16 @@ border: 2px solid #000000;
        <item row="1" column="5">
         <widget class="QPushButton" name="board_f7">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -1327,10 +1519,16 @@ border: 2px solid #000000;
        <item row="4" column="4">
         <widget class="QPushButton" name="board_e4">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -1365,10 +1563,16 @@ border: 2px solid #000000;
        <item row="0" column="2">
         <widget class="QPushButton" name="board_c8">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -1403,10 +1607,16 @@ border: 2px solid #000000;
        <item row="3" column="7">
         <widget class="QPushButton" name="board_h5">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -1441,10 +1651,16 @@ border: 2px solid #000000;
        <item row="0" column="3">
         <widget class="QPushButton" name="board_d8">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -1479,10 +1695,16 @@ border: 2px solid #000000;
        <item row="3" column="5">
         <widget class="QPushButton" name="board_f5">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -1517,10 +1739,16 @@ border: 2px solid #000000;
        <item row="6" column="1">
         <widget class="QPushButton" name="board_b2">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -1555,10 +1783,16 @@ border: 2px solid #000000;
        <item row="6" column="4">
         <widget class="QPushButton" name="board_e2">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -1593,10 +1827,16 @@ border: 2px solid #000000;
        <item row="1" column="4">
         <widget class="QPushButton" name="board_e7">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -1631,10 +1871,16 @@ border: 2px solid #000000;
        <item row="4" column="3">
         <widget class="QPushButton" name="board_d4">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -1669,10 +1915,16 @@ border: 2px solid #000000;
        <item row="1" column="3">
         <widget class="QPushButton" name="board_d7">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -1710,10 +1962,16 @@ border: 2px solid #000000;
           <bool>true</bool>
          </property>
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -1748,10 +2006,16 @@ border: 2px solid #000000;
        <item row="0" column="1">
         <widget class="QPushButton" name="board_b8">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -1786,10 +2050,16 @@ border: 2px solid #000000;
        <item row="2" column="0">
         <widget class="QPushButton" name="board_a6">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -1824,10 +2094,16 @@ border: 2px solid #000000;
        <item row="5" column="1">
         <widget class="QPushButton" name="board_b3">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -1862,10 +2138,16 @@ border: 2px solid #000000;
        <item row="7" column="5">
         <widget class="QPushButton" name="board_f1">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -1900,10 +2182,16 @@ border: 2px solid #000000;
        <item row="4" column="2">
         <widget class="QPushButton" name="board_c4">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -1941,10 +2229,16 @@ border: 2px solid #000000;
        <item row="5" column="6">
         <widget class="QPushButton" name="board_g3">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -1979,10 +2273,16 @@ border: 2px solid #000000;
        <item row="2" column="7">
         <widget class="QPushButton" name="board_h6">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -2017,10 +2317,16 @@ border: 2px solid #000000;
        <item row="4" column="0">
         <widget class="QPushButton" name="board_a4">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -2055,10 +2361,16 @@ border: 2px solid #000000;
        <item row="1" column="0">
         <widget class="QPushButton" name="board_a7">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -2093,10 +2405,16 @@ border: 2px solid #000000;
        <item row="3" column="4">
         <widget class="QPushButton" name="board_e5">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -2131,10 +2449,16 @@ border: 2px solid #000000;
        <item row="3" column="3">
         <widget class="QPushButton" name="board_d5">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -2172,10 +2496,16 @@ border: 2px solid #000000;
           <bool>true</bool>
          </property>
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -2210,10 +2540,16 @@ border: 2px solid #000000;
        <item row="7" column="6">
         <widget class="QPushButton" name="board_g1">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -2248,10 +2584,16 @@ border: 2px solid #000000;
        <item row="5" column="0">
         <widget class="QPushButton" name="board_a3">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -2286,10 +2628,16 @@ border: 2px solid #000000;
        <item row="3" column="0">
         <widget class="QPushButton" name="board_a5">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -2324,10 +2672,16 @@ border: 2px solid #000000;
        <item row="1" column="6">
         <widget class="QPushButton" name="board_g7">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -2362,10 +2716,16 @@ border: 2px solid #000000;
        <item row="7" column="3">
         <widget class="QPushButton" name="board_d1">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -2400,10 +2760,16 @@ border: 2px solid #000000;
        <item row="2" column="6">
         <widget class="QPushButton" name="board_g6">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -2438,10 +2804,16 @@ border: 2px solid #000000;
        <item row="7" column="1">
         <widget class="QPushButton" name="board_b1">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -2476,10 +2848,16 @@ border: 2px solid #000000;
        <item row="7" column="4">
         <widget class="QPushButton" name="board_e1">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -2514,10 +2892,16 @@ border: 2px solid #000000;
        <item row="4" column="6">
         <widget class="QPushButton" name="board_g4">
          <property name="sizePolicy">
-          <sizepolicy hsizetype="Minimum" vsizetype="Expanding">
+          <sizepolicy hsizetype="Fixed" vsizetype="Expanding">
            <horstretch>0</horstretch>
            <verstretch>0</verstretch>
           </sizepolicy>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>60</width>
+           <height>54</height>
+          </size>
          </property>
          <property name="font">
           <font>
@@ -2614,6 +2998,103 @@ border: 2px solid #000000;
       <property name="orientation">
        <enum>Qt::Orientation::Horizontal</enum>
       </property>
+     </widget>
+     <widget class="QWidget" name="widget" native="true">
+      <property name="geometry">
+       <rect>
+        <x>550</x>
+        <y>10</y>
+        <width>191</width>
+        <height>431</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: rgb(255, 255, 255);</string>
+      </property>
+      <widget class="QWidget" name="verticalLayoutWidget">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>10</y>
+         <width>160</width>
+         <height>80</height>
+        </rect>
+       </property>
+       <layout class="QVBoxLayout" name="Turn">
+        <item>
+         <widget class="QLabel" name="Turn1">
+          <property name="sizePolicy">
+           <sizepolicy hsizetype="Preferred" vsizetype="Expanding">
+            <horstretch>0</horstretch>
+            <verstretch>0</verstretch>
+           </sizepolicy>
+          </property>
+          <property name="maximumSize">
+           <size>
+            <width>16777215</width>
+            <height>19</height>
+           </size>
+          </property>
+          <property name="font">
+           <font>
+            <pointsize>12</pointsize>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="text">
+           <string>Current Turn: White</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="Turn2">
+          <property name="sizePolicy">
+           <sizepolicy hsizetype="Preferred" vsizetype="Expanding">
+            <horstretch>0</horstretch>
+            <verstretch>0</verstretch>
+           </sizepolicy>
+          </property>
+          <property name="maximumSize">
+           <size>
+            <width>16777215</width>
+            <height>20</height>
+           </size>
+          </property>
+          <property name="text">
+           <string>white to move</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QPushButton" name="ResetButton">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>100</y>
+         <width>161</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QPushButton{
+background-color: rgb(244, 244, 244);
+border-radius: 2px;
+border: none;
+margin: 0px;
+padding: 0px;
+}
+
+QPushButton:hover {
+border: 1px solid rgb(0, 0, 0);
+background-color: rgb(218, 218, 218);
+}
+</string>
+       </property>
+       <property name="text">
+        <string>Reset Game</string>
+       </property>
+      </widget>
      </widget>
     </widget>
    </widget>

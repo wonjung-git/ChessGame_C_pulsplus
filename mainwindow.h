@@ -21,9 +21,13 @@ public:
 
     void drawBoard();
     void handleClick(int row, int col);
+    void check_dot(int row, int col);
+    void clear_dot();
 
 private slots:
     void on_start_Button_clicked();
+
+    void on_ResetButton_clicked();
 
 private:
     Ui::MainWindow *ui;
@@ -32,8 +36,15 @@ private:
     //보드 버튼들 저장하는 2차원 배열
     QPushButton* boardButtons[8][8];
 
-    //클릭상태 저장하는 변수
+    //클릭상태 저장하는 변수들(handleClick에서 사용)
     //0 = 첫 클릭(선택) / 1 = 2번째 클릭(이동)
     bool clicked=0;
+
+    //이동가능한 칸을 저장하는 변수
+    std::vector<std::vector<int>> validate_board;
+
+    Piece *select_piece;
+
+    void updateStatus();
 };
 #endif // MAINWINDOW_H

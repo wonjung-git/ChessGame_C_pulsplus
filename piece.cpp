@@ -3,13 +3,22 @@
 #include "mymath.h"
 
 Piece::Piece() {}
+Piece::~Piece() {}
 
 bool Piece::getColor(){
     return color;
 }
 
+void Piece::position_change(Position d){
+    position = d;
+}
+
 Position Piece::getPosition(){
     return position;
+}
+
+QString Piece::whatPiece() {
+    return QString("");
 }
 
 King::King(bool c, int row, int col){
@@ -30,6 +39,14 @@ QString King::getSymbol() {
 
 QString King::whatPiece() {
     return QString('k');
+}
+
+void King::k_move() {
+    move = 1;
+}
+
+bool King::get_move() {
+    return move;
 }
 
 Queen::Queen(bool c, int row, int col){
@@ -74,6 +91,13 @@ QString Rook::whatPiece() {
     return QString('r');
 }
 
+void Rook::r_move() {
+    move = 1;
+}
+
+bool Rook::get_move() {
+    return move;
+}
 
 Bishop::Bishop(bool c, int row, int col){
     color = c;
@@ -138,7 +162,7 @@ bool Pawn::canMove(Position d, Piece* squares[8][8]) {
             return 1;
 
         //첫 move면 2칸 앞도 가능
-        if(move==0 && d.row == position.row - 2 && d.col == position.col && squares[d.row][d.col] == nullptr)
+        if(move==0 && d.row == position.row - 2 && d.col == position.col && squares[d.row][d.col] == nullptr && isPathClear(position, d, squares))
             return 1;
 
         return 0;
@@ -154,7 +178,7 @@ bool Pawn::canMove(Position d, Piece* squares[8][8]) {
             return 1;
 
         //첫 move면 2칸 뒤도 가능
-        if(move==0 && d.row == position.row + 2 && d.col == position.col && squares[d.row][d.col] == nullptr)
+        if(move==0 && d.row == position.row + 2 && d.col == position.col && squares[d.row][d.col] == nullptr && isPathClear(position, d, squares))
             return 1;
 
         return 0;
@@ -169,4 +193,8 @@ QString Pawn::getSymbol() {
 
 QString Pawn::whatPiece() {
     return QString('p');
+}
+
+void Pawn::p_move(){
+    move = 1;
 }

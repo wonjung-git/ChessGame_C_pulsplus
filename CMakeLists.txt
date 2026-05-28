@@ -15,6 +15,9 @@ qt_add_executable(chess
     board.h board.cpp
     mymath.h
     gamemanager.h gamemanager.cpp
+    mymath.cpp
+    promotion_widget.h promotion_widget.cpp promotion_widget.ui
+    winner_page.h winner_page.cpp winner_page.ui
 
 )
 
