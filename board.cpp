@@ -32,6 +32,12 @@ Board::Board(Board& other) {
     enpassant_target = other.enpassant_target;
 }
 
+Board::~Board(){
+    for(int i =0; i<8; i++)
+        for(int j=0; j<8; j++)
+            delete squares[i][j];
+}
+
 Piece* Board::getPiece(int row, int col){
     return squares[row][col];
 }

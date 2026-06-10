@@ -16,6 +16,8 @@ public:
 
     Board(Board& other);
 
+    ~Board();
+
     Piece* getPiece(int row, int col);
 
     //현재 보드의 s위치의 기물을 d로 move하는 함수

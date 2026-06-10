@@ -16,6 +16,7 @@ public:
     ~winner_page();
 
     void set_winner(int color);
+    void timeOut_winner(bool color);
 
 private slots:
     void on_restart_button_clicked();

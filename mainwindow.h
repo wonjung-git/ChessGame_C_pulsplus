@@ -45,6 +45,14 @@ private:
 
     Piece *select_piece;
 
+    int b_time = 60, w_time=60;
+
     void updateStatus();
+
+    //timer부분
+    void onTick();
+    QTimer* m_timer;
+    void timeOut(bool color);
+
 };
 #endif // MAINWINDOW_H

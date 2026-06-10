@@ -34,3 +34,15 @@ void winner_page::set_winner(int color){
     }
 }
 
+void winner_page::timeOut_winner(bool color){
+    ui->label_2->setText(QString("Time Out!"));
+
+    if(color == 1){
+        ui->label->setText(QString("White is winner!"));
+    }
+    else{
+        ui->label->setText(QString("Black is winner!"));
+    }
+}
+
+

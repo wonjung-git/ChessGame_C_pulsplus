@@ -4,8 +4,18 @@
 
 int main(int argc, char *argv[])
 {
-    QApplication a(argc, argv);
-    MainWindow w;
-    w.show();
-    return QApplication::exec();
+    try{
+        QApplication a(argc, argv);
+        MainWindow w;
+        w.show();
+        return QApplication::exec();
+    }
+    catch(const std::exception& e){
+        qDebug() << e.what();
+        return 1;
+    }
+    catch(...){
+        qDebug() << "main() 오류";
+        return 1;
+    }
 }

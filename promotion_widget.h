@@ -28,7 +28,7 @@ private slots:
 
 private:
     Ui::promotion_widget *ui;
-    char promotion;
+    char promotion = 'q';
 };
 
 #endif // PROMOTION_WIDGET_H
