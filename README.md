@@ -7,6 +7,7 @@
 - Qt Creator
 
 ## 클래스 구조
+![alt text](chess_UML.png)
 - MainWindow : UI 담당 (drawBoard, handleClick)
 - GameManager : 게임 로직 담당 (validateMove, checkState, switchTurn)
 - Board : 보드 상태 관리 (squares[8][8], movePiece)
